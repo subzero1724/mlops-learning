@@ -29,3 +29,6 @@ def test_mismatched_data_length():
 def test_empty_dataset():
     with pytest.raises(ValueError):
         calculate_accuracy([], [])
+        
+def test_intentional_failure():
+    assert 1 == 2
